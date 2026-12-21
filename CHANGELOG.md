@@ -5,7 +5,7 @@ All notable changes to LTX Video Generator will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## [2.3.90] - 2026-12-20
 
 ### Fixed
 - LTX-2.5 generation no longer fails with a Python `SyntaxError` when frame count or auto-duration arguments are embedded (stray closing quote in the Swift raw-string fragments).
