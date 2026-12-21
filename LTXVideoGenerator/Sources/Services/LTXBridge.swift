@@ -1047,7 +1047,7 @@ except Exception as e:
                 "Auto duration: DurationHead will pick the length (bounds \(lo)–\(hi)s)..."
             )
         } else {
-            framesArg = #""-f", str(\#(params.numFrames)),""#
+            framesArg = #""-f", str(\#(params.numFrames)),"#
         }
 
         let script = """
