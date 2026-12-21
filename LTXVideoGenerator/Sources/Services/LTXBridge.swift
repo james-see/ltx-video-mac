@@ -1041,7 +1041,7 @@ except Exception as e:
         if autoDurationActive {
             let lo = Int(params.autoDurationMinSeconds.rounded(.up))
             let hi = max(lo, Int(params.autoDurationMaxSeconds.rounded(.down)))
-            framesArg = #""--auto-duration", "\#(lo):\#(hi)",""#
+            framesArg = #""--auto-duration", "\#(lo):\#(hi)","#
             progressHandler(
                 0.1,
                 "Auto duration: DurationHead will pick the length (bounds \(lo)–\(hi)s)..."

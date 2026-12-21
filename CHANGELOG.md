@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ### Fixed
-- LTX-2.5 generation no longer fails with a Python `SyntaxError` when a frame count is set (stray quote in the embedded `-f` script fragment).
+- LTX-2.5 generation no longer fails with a Python `SyntaxError` when frame count or auto-duration arguments are embedded (stray closing quote in the Swift raw-string fragments).
 
 ## [2.3.89] - 2026-11-13
 
