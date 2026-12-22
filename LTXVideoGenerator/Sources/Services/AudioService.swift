@@ -59,23 +59,23 @@ struct ElevenLabsVoice: Identifiable, Codable {
     static let defaultVoices: [ElevenLabsVoice] = [
         // American voices
         ElevenLabsVoice(voice_id: "21m00Tcm4TlvDq8ikWAM", name: "Rachel", accent: "US Female"),
-        ElevenLabsVoice(voice_id: "EXAVITQu4vr4xnSDxMaL", name: "Sarah", accent: "US Female"),
-        ElevenLabsVoice(voice_id: "cgSgspJ2msm6clMCkdW9", name: "Jessica", accent: "US Female"),
+        ElevenLabsVoice(voice_id: "OZ0L6eISlOejga3XjDFt", name: "Sarah", accent: "US Female"),
+        ElevenLabsVoice(voice_id: "g7LVvkPWALzPxOQbF6OE", name: "Jessica", accent: "US Female"),
         ElevenLabsVoice(voice_id: "9BWtsMINqrJLrRacOk9x", name: "Aria", accent: "US Female"),
         ElevenLabsVoice(voice_id: "pNInz6obpgDQGcFmaJgB", name: "Adam", accent: "US Male"),
         ElevenLabsVoice(voice_id: "TxGEqnHWrfWFTfGW9XjX", name: "Josh", accent: "US Male"),
-        ElevenLabsVoice(voice_id: "nPczCjzI2devNBz1zQrb", name: "Brian", accent: "US Male"),
-        ElevenLabsVoice(voice_id: "cjVigY5qzO86Huf0OWal", name: "Eric", accent: "US Male"),
+        ElevenLabsVoice(voice_id: "8dEUmyPMdDdK91vboYih", name: "Brian", accent: "US Male"),
+        ElevenLabsVoice(voice_id: "l7kNoIfnJKPg7779LI2t", name: "Eric", accent: "US Male"),
         // British voices
-        ElevenLabsVoice(voice_id: "Xb7hH8MSUJpSbSDYk0k2", name: "Alice", accent: "UK Female"),
-        ElevenLabsVoice(voice_id: "pFZP5JQG7iQjIQuC4Bku", name: "Lily", accent: "UK Female"),
+        ElevenLabsVoice(voice_id: "BFd5oBc2DDna33pSi4Gf", name: "Alice", accent: "UK Female"),
+        ElevenLabsVoice(voice_id: "22N9cF8z0o7y23njdyaY", name: "Lily", accent: "UK Female"),
         ElevenLabsVoice(voice_id: "XB0fDUnXU5powFXDhCwa", name: "Charlotte", accent: "UK Female"),
-        ElevenLabsVoice(voice_id: "onwK4e9ZLuTAKqWW03F9", name: "Daniel", accent: "UK Male"),
-        ElevenLabsVoice(voice_id: "JBFqnCBsd6RMkjVDRZzb", name: "George", accent: "UK Male"),
-        ElevenLabsVoice(voice_id: "SOYHLrjzK2X1ezoPC6cr", name: "Harry", accent: "UK Male"),
+        ElevenLabsVoice(voice_id: "fnYMz3F5gMEDGMWcH1ex", name: "Daniel", accent: "UK Male"),
+        ElevenLabsVoice(voice_id: "6WwXjDDEMyNmFG95zycZ", name: "George", accent: "UK Male"),
+        ElevenLabsVoice(voice_id: "10NkTYmU7tSz3Kkl3Lex", name: "Harry", accent: "UK Male"),
         // Australian voices
-        ElevenLabsVoice(voice_id: "IKne3meq5aSn9XLyUdCD", name: "Charlie", accent: "AU Male"),
-        ElevenLabsVoice(voice_id: "XrExE9yKIg1WjnnlVkGX", name: "Matilda", accent: "AU Female")
+        ElevenLabsVoice(voice_id: "jSuBIjxMKhqIfb0wCK1F", name: "Charlie", accent: "AU Male"),
+        ElevenLabsVoice(voice_id: "QtY3JBOUKEB5xzrRfOKc", name: "Matilda", accent: "AU Female")
     ]
 }
 
